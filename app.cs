@@ -10,7 +10,7 @@ using System;
           Console.Write("Введите второе число: "); 
           double b = double.Parse(Console.ReadLine());
 
-          double result = 0
+          double result = 0;
           if (op == "+") result = a + b;
           else if (op == "-") result = a - b;
           else if (op == "*") result = a * b;
