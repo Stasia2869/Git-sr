@@ -4,7 +4,7 @@ using System;
        static void Main() {
          Console.WriteLine("Калькулятор v2.0-GITHUB"); 
 
-           int result=Subtract(40, 12);
+           int result=Subtract(40, 15);
            Console.WriteLine("Разность: " + result);
        }
        static int Subtract(int a, int b)
